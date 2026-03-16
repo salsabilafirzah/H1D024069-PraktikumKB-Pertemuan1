@@ -1,5 +1,4 @@
 # PROGRAM SIMULASI KOPI-KOPIAN
-# NIM-PraktikumKB-Pertemuan1
 
 # Library 1: random - untuk menentukan takaran kopi
 import random
